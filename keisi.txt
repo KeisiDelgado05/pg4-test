@@ -1,2 +1,0 @@
-Hola, soy Keisi y estoy aprendiendo Git.
-Esta es una modificación de prueba.
